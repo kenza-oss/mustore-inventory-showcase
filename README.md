@@ -1,0 +1,1 @@
+# mustore-inventory-showcase
