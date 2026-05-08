@@ -1,19 +1,33 @@
-# MuStore - Inventory Audit & Management System
+# MUStore Inventory - Auditing & Management System
 
 ![Status](https://img.shields.io/badge/Status-Completed-green) ![Stack](https://img.shields.io/badge/Stack-Python--REST_API-blue)
 
-**MuStore** est un systeme robuste d'audit et de gestion d'inventaire concu pour automatiser la verification des donnees produits sur les plateformes e-commerce.
+**MUStore Inventory** est une solution robuste d'audit et de gestion d'inventaire concue pour automatiser la verification des donnees produits sur les plateformes e-commerce.
+
+---
+
+## Architecture & Design
+
+```mermaid
+graph TD
+    A[Scanner / Client Mobile] --> B[React Frontend]
+    B --> C[Express API]
+    C --> D[MongoDB / PostgreSQL]
+    C --> E[Audit Engine]
+    E --> F[PDF Reports]
+```
 
 ## Fonctionnalites Cles
-- Audit Automatise : Script Python capable d'analyser des milliers de produits pour identifier les donnees manquantes (ex: images).
-- - Integration API : Consommation de l'API REST de MuStore pour l'extraction et la mise a jour des donnees en temps reel.
-  - - Reporting de Donnees : Generation de listes de verification (JSON/TXT) pour faciliter la maintenance du catalogue.
-    - - Securite : Gestion securisee des authentifications admin pour les operations critiques.
+- **Audit Automatise** : Script Python capable d'analyser des milliers de produits pour identifier les donnees manquantes.
+- - **Integration API** : Consommation de l'API REST de MUStore pour l'extraction et la mise a jour des donnees en temps reel.
+  - - **Reporting de Donnees** : Generation de listes de verification pour faciliter la maintenance de la maintenance du catalogue.
+    - - **Securite** : Gestion securisee des authentifications admin pour les operations critiques.
      
       - ## Stack Technique
-      - - Backend : Python 3.x.
-        - - Integrations : REST APIs, JSON data processing.
-          - - Tools : Scripts d'automatisation pour le mapping de donnees.
+      - - **Backend** : Python 3.x, REST APIs.
+        - - **Integrations** : JSON data processing, Audit scripts.
+          - - **Tools** : Automatisation pour le mapping de donnees.
            
             - ---
-            > Note : Le code source de ce projet est sous licence privee. Ce depot sert de vitrine technique pour demontrer les capacites d'automatisation et de gestion de donnees.
+            *Note: Ce depot est un showcase documentaire. Le code source est proprietaire et n'est pas disponible publiquement.*
+            
